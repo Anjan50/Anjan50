@@ -37,32 +37,6 @@ Master's in Computer Science from **NC State University** with expertise in full
 
 ---
 
-## 💼 Professional Experience
-
-### 🏢 Software Analyst | **SVTronics, Inc.** | *Jun 2025 – Current*
-- Developed automated Python scripts for PCB circuit validation, reducing manual testing time by **40%**
-- Led end-to-end web and mobile development for Smart Ring diagnostics platform using React, Node.js, and Firebase
-- Built data pipelines using Python (Pandas, NumPy) for PowerBI dashboard integration
-- Created automated test suites improving firmware QA reliability by **30%**
-
-### 🏢 Software Developer Intern | **Orusha LLC** | *Jan 2025 – May 2025*
-- Designed workflow tests and Python validators for X12 837/835 EDI claim files aligned to HIPAA X12
-- Built data integrity checks using Hadoop on GCP Dataproc
-- Scripted pytest/pydantic checks with CI/CD on GitHub Actions
-
-### 🏢 Software Engineer (RA) | **North Carolina State University** | *Jan 2024 – Nov 2024*
-- Built risk-analysis web app for fintech loans with Bloomberg API integration
-- Implemented PyTorch models on AWS SageMaker and GCP Vertex AI for credit risk analysis
-- Provisioned infrastructure on AWS (S3, RDS, EKS) with Terraform
-- Set up CI/CD pipelines and containerized services with Docker/Kubernetes
-
-### 🏢 Full Stack Developer | **Azillik** | *Jun 2023 – Jun 2024*
-- Led UI development in Next.js with TypeScript and Tailwind CSS
-- Implemented LLM personalization via LangChain with OpenAI/Azure OpenAI
-- Built npm UI component packages and serverless endpoints on AWS Lambda
-
----
-
 ## 🛠️ Tech Stack
 
 ### **Languages**
@@ -167,7 +141,7 @@ Comprehensive analysis using ns-3 network simulator for performance evaluation.
 - **Key Courses:** Distributed Systems, Cloud Computing, Software Engineering, Algorithms
 
 ### **Parul Institute of Engineering & Technology**
-- **Bachelor of Technology, Computer Science & Engineering** | *Aug 2019 – Apr 2023*
+- **Bachelor of Technology, Computer Science & Engineering** |
 - **CGPA:** 8.2/10
 - **Key Courses:** Data Structures & Algorithms, Machine Learning, Cloud Computing, Database Systems
 
