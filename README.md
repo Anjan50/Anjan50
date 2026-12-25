@@ -20,68 +20,14 @@
 
 <img src="assets/trace.svg" width="100%" alt="One question passes through the gateway, dense and keyword search, reranking and cited generation, with human review if unsure. p95 latency is under 2.5 seconds.">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/icons/search.svg" width="44" height="44" alt="">
-
-### Cited answers on the factory floor
-
-Hybrid search over work instructions, standards and defect history. **Lookup time fell 60%**, and every change passes an evaluation gate before release. ✅
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/icons/bot.svg" width="44" height="44" alt="">
-
-### Agents that triage failures
-
-LangGraph workflows query databases and ERP APIs, then draft a root cause. **Manual triage fell 40%**, and unsure cases go to a person. 🙋
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/icons/file-check-2.svg" width="44" height="44" alt="">
-
-### Documents into clean data
-
-Test logs, supplier PDFs, claims and clinical forms become validated JSON. **15,000+ records a month**, with mismatches flagged for review. 📄
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/icons/plug.svg" width="44" height="44" alt="">
-
-### Business systems opened to agents
-
-ERP, inventory and quality queries run as **MCP servers**, so non-engineers get reports without custom code. 🔌
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="assets/icons/activity.svg" width="44" height="44" alt="">
-
-### LLM operations that save money
-
-Tracing, cost dashboards, semantic caching and model fallbacks. **LLM spend fell 35%**, with p95 latency under 2.5 seconds. 💸
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/icons/users.svg" width="44" height="44" alt="">
-
-### Tools people actually use
-
-I sit with production, inventory and quality teams and turn their workflows into tested tools. **50+ people use them daily.** 🤝
-
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="assets/work/cite.svg" width="416" alt="Cited answers. 60% less time finding documents. Hybrid search over work instructions and standards. Each change passes an evaluation gate first.">
+<img src="assets/work/triage.svg" width="416" alt="Failure triage agents. 40% less manual triage. LangGraph agents draft the likely root cause. Unsure cases go to a person.">
+<img src="assets/work/json.svg" width="416" alt="Documents to data. 15,000+ records a month. Logs, PDFs and claims become validated JSON. Mismatches are flagged for human review.">
+<img src="assets/work/mcp.svg" width="416" alt="Systems for agents. MCP servers for live data. Agents and non-engineers can request reports without anyone writing custom code.">
+<img src="assets/work/cost.svg" width="416" alt="Leaner LLM operations. 35% lower LLM spend. Tracing, semantic caching and model fallbacks, with p95 latency under 2.5 seconds.">
+<img src="assets/work/people.svg" width="416" alt="Tools people use. 50+ daily users. I sit with production and quality teams and turn their workflows into tested tools.">
+</p>
 
 ## <img src="assets/icons/lock.svg" width="32" height="32" alt=""> &nbsp;Private projects, open for a walkthrough
 
@@ -121,88 +67,16 @@ Found where a multi-GPU training job lost time and made it **1.8x faster**, then
 
 ## <img src="assets/icons/code-xml.svg" width="32" height="32" alt=""> &nbsp;Code you can read now
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ✉️ [CoverAI](https://github.com/Anjan50/coverai)
-
-Writes tailored cover letters through OpenAI, Gemini or Claude, behind **one provider layer**.
-
-<img src="assets/chips/react.svg" height="34" alt="React"> <img src="assets/chips/typescript.svg" height="34" alt="TypeScript"> <img src="assets/chips/vite.svg" height="34" alt="Vite">
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ [Kubernetes overlay acceleration](https://github.com/Anjan50/accel-overlay-nw)
-
-Team research on kernel packet steering in VXLAN networks. **Up to 24% more throughput.**
-
-<img src="assets/chips/linux.svg" height="34" alt="Linux"> <img src="assets/chips/kubernetes.svg" height="34" alt="Kubernetes"> <img src="assets/chips/helm.svg" height="34" alt="Helm">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📝 [Collaborative editor](https://github.com/Anjan50/Docs-Style-Collaboration-Service)
-
-**Live multi-user editing** over WebSockets, like a small Google Docs.
-
-<img src="assets/chips/python.svg" height="34" alt="Python"> <img src="assets/chips/react.svg" height="34" alt="React"> <img src="assets/chips/dynamodb.svg" height="34" alt="DynamoDB">
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 [Product reviews pipeline](https://github.com/Anjan50/Product-Reviews-ETL---Analytics)
-
-**Distributed batch ETL** and analytics on Amazon reviews.
-
-<img src="assets/chips/spark.svg" height="34" alt="Spark"> <img src="assets/chips/airflow.svg" height="34" alt="Airflow"> <img src="assets/chips/hadoop.svg" height="34" alt="Hadoop">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 [GenAI book recommender](https://github.com/Anjan50/Distributed-Book-Recommender)
-
-Describe a book in plain words and **vector search** finds it.
-
-<img src="assets/chips/llms.svg" height="34" alt="LLMs"> <img src="assets/chips/python.svg" height="34" alt="Python"> <img src="assets/chips/gradio.svg" height="34" alt="Gradio">
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 [Game AI agents](https://github.com/Anjan50/Intelligent-Agent-Pathfinding-Using-Behavior-Trees-and-Machine-Learning)
-
-Pathfinding, behavior trees and **learned decision trees**.
-
-<img src="assets/chips/cpp.svg" height="34" alt="C++"> <img src="assets/chips/python.svg" height="34" alt="Python">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📡 [TCP Cubic vs DCTCP](https://github.com/Anjan50/tcp-dctcp-network-analysis)
-
-Simulates **congestion control** when flows compete for a link.
-
-<img src="assets/chips/cpp.svg" height="34" alt="C++"> <img src="assets/chips/ns-3.svg" height="34" alt="ns-3">
-
-</td>
-<td width="50%" valign="top">
-
-### 🔒 More in private
-
-Four larger systems are shown above. **Ask me for a walkthrough** of the design and code.
-
-<img src="assets/chips/langgraph.svg" height="34" alt="LangGraph"> <img src="assets/chips/vllm.svg" height="34" alt="vLLM"> <img src="assets/chips/pytorch.svg" height="34" alt="PyTorch">
-
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/Anjan50/coverai"><img src="assets/repos/coverai.svg" width="416" alt="CoverAI. Tailored cover letters through OpenAI, Gemini or Claude, behind one provider layer. Built with React, TypeScript, Vite."></a>
+<a href="https://github.com/Anjan50/accel-overlay-nw"><img src="assets/repos/overlay.svg" width="416" alt="Kubernetes networking. Team research on kernel packet steering: up to 24% more throughput. Built with Linux, Kubernetes, Helm."></a>
+<a href="https://github.com/Anjan50/Docs-Style-Collaboration-Service"><img src="assets/repos/editor.svg" width="416" alt="Collaborative editor. Live multi-user editing over WebSockets, like a small Google Docs. Built with Python, React, DynamoDB."></a>
+<a href="https://github.com/Anjan50/Product-Reviews-ETL---Analytics"><img src="assets/repos/reviews.svg" width="416" alt="Product reviews pipeline. Distributed batch ETL and analytics on Amazon reviews. Built with Spark, Airflow, Hadoop."></a>
+<a href="https://github.com/Anjan50/Distributed-Book-Recommender"><img src="assets/repos/books.svg" width="416" alt="GenAI book recommender. Describe a book in plain words and vector search finds it. Built with LLMs, Python, Gradio."></a>
+<a href="https://github.com/Anjan50/Intelligent-Agent-Pathfinding-Using-Behavior-Trees-and-Machine-Learning"><img src="assets/repos/game.svg" width="416" alt="Game AI agents. Pathfinding, behavior trees and learned decision trees. Built with C++, Python."></a>
+<a href="https://github.com/Anjan50/tcp-dctcp-network-analysis"><img src="assets/repos/tcp.svg" width="416" alt="TCP Cubic vs DCTCP. Simulates congestion control when flows compete for a link. Built with C++, ns-3."></a>
+<a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/repos/private.svg" width="416" alt="More in private. Four larger systems are shown above. Email me for a walkthrough of the code. Built with LangGraph, vLLM, PyTorch."></a>
+</p>
 
 ## <img src="assets/icons/wrench.svg" width="32" height="32" alt=""> &nbsp;Tech stack
 
@@ -284,42 +158,14 @@ Four larger systems are shown above. **Ask me for a walkthrough** of the design 
 
 [![Profile checks](https://github.com/Anjan50/Anjan50/actions/workflows/profile.yml/badge.svg)](https://github.com/Anjan50/Anjan50/actions/workflows/profile.yml) [![CodeQL](https://github.com/Anjan50/Anjan50/actions/workflows/codeql.yml/badge.svg)](https://github.com/Anjan50/Anjan50/actions/workflows/codeql.yml)
 
-I run this page like a small production repo. **Click any item to see it working.**
+I run this page like a small production repo. **Click any card to see it working.**
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔏 [Signed artwork](https://github.com/Anjan50/Anjan50/attestations)
-
-**Artifact attestations** prove each image came from this repo, with no stored signing keys.
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [Least-privilege workflows](https://github.com/Anjan50/Anjan50/blob/main/.github/workflows/profile.yml)
-
-Actions are **pinned to commit SHAs**, and each job gets only the permissions it needs.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [Agent-ready repo](https://github.com/Anjan50/Anjan50/blob/main/AGENTS.md)
-
-**AGENTS.md** sets the rules for coding agents, plus a [custom review agent](https://github.com/Anjan50/Anjan50/blob/main/.github/agents/profile-reviewer.agent.md).
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 [Automated quality gate](https://github.com/Anjan50/Anjan50/blob/main/scripts/check_profile.py)
-
-Every push checks **links, alt text and reduced-motion support**. A weekly run catches dead links.
-
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/Anjan50/Anjan50/attestations"><img src="assets/build/signed.svg" width="416" alt="Signed artwork. Attestations prove each image came from this repo, with no stored signing keys."></a>
+<a href="https://github.com/Anjan50/Anjan50/blob/main/.github/workflows/profile.yml"><img src="assets/build/workflows.svg" width="416" alt="Least-privilege workflows. Actions are pinned to commit SHAs. Each job gets only the permissions it needs."></a>
+<a href="https://github.com/Anjan50/Anjan50/blob/main/AGENTS.md"><img src="assets/build/agents.svg" width="416" alt="Agent-ready repo. AGENTS.md sets the rules for coding agents, alongside a custom review agent."></a>
+<a href="https://github.com/Anjan50/Anjan50/blob/main/scripts/check_profile.py"><img src="assets/build/quality.svg" width="416" alt="Automated quality gate. Every push checks links, alt text and motion settings. A weekly run finds dead links."></a>
+</p>
 
 ```mermaid
 flowchart LR
