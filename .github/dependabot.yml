@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7 # skip brand-new releases in case one is compromised
+    groups:
+      actions:
+        patterns: ["*"]

@@ -280,6 +280,67 @@ Four larger systems are shown above. **Ask me for a walkthrough** of the design 
 <img src="assets/tech/next-js.svg" height="88" alt="Next.js">
 </p>
 
+## <img src="assets/icons/shield-check.svg" width="32" height="32" alt=""> &nbsp;How this profile is built
+
+[![Profile checks](https://github.com/Anjan50/Anjan50/actions/workflows/profile.yml/badge.svg)](https://github.com/Anjan50/Anjan50/actions/workflows/profile.yml) [![CodeQL](https://github.com/Anjan50/Anjan50/actions/workflows/codeql.yml/badge.svg)](https://github.com/Anjan50/Anjan50/actions/workflows/codeql.yml)
+
+I run this page like a small production repo. **Click any item to see it working.**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔏 [Signed artwork](https://github.com/Anjan50/Anjan50/attestations)
+
+**Artifact attestations** prove each image came from this repo, with no stored signing keys.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [Least-privilege workflows](https://github.com/Anjan50/Anjan50/blob/main/.github/workflows/profile.yml)
+
+Actions are **pinned to commit SHAs**, and each job gets only the permissions it needs.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Agent-ready repo](https://github.com/Anjan50/Anjan50/blob/main/AGENTS.md)
+
+**AGENTS.md** sets the rules for coding agents, plus a [custom review agent](https://github.com/Anjan50/Anjan50/blob/main/.github/agents/profile-reviewer.agent.md).
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [Automated quality gate](https://github.com/Anjan50/Anjan50/blob/main/scripts/check_profile.py)
+
+Every push checks **links, alt text and reduced-motion support**. A weekly run catches dead links.
+
+</td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+  A[Push] --> B[Check images,<br/>alt text and links]
+  A --> C[CodeQL scan]
+  B --> D[Sign with a<br/>short-lived identity]
+  D --> E[Public attestation]
+  F[Dependabot] -->|monthly updates| A
+  G[Review agent] -->|reads AGENTS.md| A
+```
+
+<details>
+<summary><b>🔏 Verify the signature yourself</b></summary>
+
+```bash
+gh repo clone Anjan50/Anjan50 && cd Anjan50
+gh attestation verify assets/banner.svg --repo Anjan50/Anjan50
+```
+
+</details>
+
 ## <img src="assets/icons/graduation-cap.svg" width="32" height="32" alt=""> &nbsp;Background
 
 - 🎓 **Master of Science in Computer Science**, North Carolina State University
