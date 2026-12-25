@@ -48,4 +48,4 @@ jobs:
         with:
           subject-path: |
             README.md
-            assets/*.svg
+            assets/**/*.svg
