@@ -1,171 +1,90 @@
-<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Anjan Diyora, AI engineer. An animated map of skills in four clusters: retrieval, agents, inference and platform. A search query lands and the nearest skills light up.">
 
-# 👋 Hi, I'm Anjan Diyora
+I build LLM systems that people rely on at work: assistants that cite their sources, agents that know when to ask a human, and the gateways, evaluations and GPU serving underneath. My usual stack is Python, FastAPI, PostgreSQL, LangGraph and Kubernetes.
 
-### Software Engineer | Full-Stack Developer | Cloud Architect
+**Open to AI engineering, backend platform and forward-deployed roles.** Based in Plano, Texas.
 
-📍 **Raleigh, NC** | 🔍 **Seeking Full-time SDE Role** | 📧 **adiyora@ncsu.edu**
+[LinkedIn](https://linkedin.com/in/anjandiyora) | [Email](mailto:diyoraanjan%2Bcareers@gmail.com) | [LeetCode](https://leetcode.com/u/an_diyora/) | [X](https://x.com/DiyoraAnjan)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anjandiyora)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anjan50)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/an_diyora/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/diyoraanjan)
+## Measured results
 
-</div>
+<img src="assets/results.svg" width="100%" alt="Reduced: document lookup time 60%, manual failure triage 40%, LLM spend 35%, regression test cycle 30%, p50 inference latency 2.6x faster. Raised: grounded-answer accuracy from 71% to 89%, recall@5 by 22%, training throughput 1.8x, pod network throughput up to 24%.">
 
----
+These come from production systems and from the projects below.
 
-## 📊 GitHub Stats
+## What I have shipped in production
 
-<div align="center">
+<img src="assets/trace.svg" width="100%" alt="One question passes through the gateway, dense and keyword search, reranking and cited generation, with human review if unsure. p95 latency is under 2.5 seconds.">
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Anjan50&theme=radical&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
+- **Cited answers for engineers on a factory floor.** Hybrid search over work instructions, standards and defect history, with cross-encoder reranking. Every prompt or retriever change has to pass an evaluation gate in CI before release.
+- **Agents that triage test failures.** LangGraph workflows query databases and ERP APIs, draft a root-cause summary, and pass low-confidence cases to a reviewer.
+- **Documents turned into validated data.** Test logs, supplier PDFs, claims and clinical forms become schema-checked JSON. Fields that disagree with source records go to a person.
+- **Business systems opened to agents.** ERP, inventory and quality queries run as Model Context Protocol servers, so non-engineers can request reports without custom code.
+- **LLM operations.** Tracing, token and latency dashboards, semantic caching and model fallbacks.
 
-</div>
+## Projects in private development
 
----
+The code for these four is private. The diagrams show how each one is built, and the screens are mockups. I'm happy to walk through the design and code on a call.
 
-## 🚀 About Me
+### Conductor: multi-agent workflow platform
 
-Master's in Computer Science from **NC State University** with expertise in full-stack development, cloud computing, and distributed systems. Passionate about building scalable applications, AI/ML solutions, and contributing to open-source projects.
+A planner splits the job and routes each part to a specialist agent. Runs survive a crash, and a person steps in when confidence drops.
 
-**Current Focus:**
-- 🔍 Seeking Full-time Software Development Engineer positions
-- 🏗️ Building scalable microservices and cloud-native applications
-- 🤖 Exploring AI/ML and LLM integration in production systems
-- ☁️ Deepening expertise in AWS, GCP, and Kubernetes
+<img src="assets/conductor.svg" width="100%" alt="Conductor architecture: planner, tool, research and code agents, shared memory and durable runs, beside a mockup of the human review console.">
 
----
+`LangGraph` `MCP` `PostgreSQL` `Chroma` `Redis` `Celery` `React`
 
-## 🛠️ Tech Stack
+### Groundwork: hybrid search RAG engine
 
-### **Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+Answers questions over internal documents and shows the passage behind each claim. Combining dense and keyword search, then reranking, improved recall@5 by 22% over dense search alone.
 
-### **Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+<img src="assets/groundwork.svg" width="100%" alt="Groundwork pipeline: parse, chunk, dense and keyword search, reciprocal rank fusion, rerank, answer. Below it, a mockup of a cited answer with its sources.">
 
-### **Backend & Cloud**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
+`Unstructured` `pgvector` `Qdrant` `BM25` `Ragas` `Kubernetes Jobs`
 
-### **Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+### Switchboard: LLM gateway and inference platform
 
-### **AI/ML**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+Every model call goes through one endpoint with budgets, rate limits and tracing. If a provider is down or throttled, requests move to another.
 
----
+<img src="assets/switchboard.svg" width="100%" alt="Switchboard: apps, agents and batch jobs call one gateway, which fails over from a throttled provider to a healthy one across OpenAI, Anthropic, Ollama and self-hosted vLLM.">
 
-## 🎯 Featured Projects
+`LiteLLM` `vLLM` `GKE` `Helm` `Terraform` `OpenTelemetry` `Prometheus` `Grafana`
 
-### 🤖 AI/ML Projects
+### Tensorforge: distributed training and inference optimization
 
-#### [AI Cover Letter Generator](https://coverai.sutralink.com/)
-AI-powered cover letter generator with multi-AI integration (ChatGPT, Gemini, Claude) using advanced RAG techniques.
-- **Tech:** React.js, TypeScript, Canvas API, RAG, Multi-AI Providers
-- **Features:** Real-time AI suggestions, professional templates, context analysis
+Profiled a multi-GPU fine-tuning job to find where time was lost, then compressed the models to run faster on CPUs.
 
-#### [ResAI - AI-Powered Resume Builder](https://resai.sutralink.com/)
-Next.js-powered resume builder with multi-AI integration for ATS-optimized resumes.
-- **Tech:** Next.js, TypeScript, Gemini/Claude/ChatGPT APIs
-- **Features:** Smart parsing, ATS optimization, precision-crafted templates
+<img src="assets/tensorforge.svg" width="100%" alt="Tensorforge: 1.8x training throughput across GPUs with DDP and FSDP, and 2.6x faster p50 latency after ONNX export, operator fusion and INT8 quantization.">
 
-#### [Sutralink - AI Agent Platform](https://sutralink.com)
-Autonomous AI agents that orchestrate workflows with ethical AI implementation.
-- **Tech:** AI/ML, Chrome Extension, Workflow Orchestration
-- **Features:** Autonomous agents, real-time suggestions, browser integration
+`PyTorch` `DDP` `FSDP` `ONNX` `torch.compile` `OpenVINO`
 
-### 💻 Software Projects
+## Code you can read now
 
-#### [GitHub Contribution Analyzer](https://github.com/Anjan50/github-contribution-analyzer)
-Full-stack analytics platform for processing GitHub data and visualizing contribution patterns.
-- **Tech:** Flask, GraphQL, ReactJS, D3.js, MongoDB
-- **Features:** Real-time analytics, interactive visualizations, scalable architecture
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [CoverAI](https://github.com/Anjan50/coverai) | Writes tailored cover letters through OpenAI, Gemini or Claude, behind one provider layer | React, TypeScript, Vite |
+| [Kubernetes overlay acceleration](https://github.com/Anjan50/accel-overlay-nw) | Team research on kernel packet steering in VXLAN networks, with up to 24% more throughput | Linux kernel, Calico, Helm |
+| [Collaborative document editor](https://github.com/Anjan50/Docs-Style-Collaboration-Service) | Live multi-user editing over WebSockets | Python, React, DynamoDB |
+| [Product reviews pipeline](https://github.com/Anjan50/Product-Reviews-ETL---Analytics) | Batch ETL and analytics on Amazon reviews | Spark, Airflow, HDFS |
+| [GenAI book recommender](https://github.com/Anjan50/Distributed-Book-Recommender) | Finds books from a plain-language description | LLMs, vector search, Gradio |
+| [Game AI agents](https://github.com/Anjan50/Intelligent-Agent-Pathfinding-Using-Behavior-Trees-and-Machine-Learning) | Pathfinding, behavior trees and learned decision trees | C++, Python, SFML |
+| [TCP Cubic vs DCTCP](https://github.com/Anjan50/tcp-dctcp-network-analysis) | Simulates congestion control under contention | C++, ns-3 |
 
-#### [Go Feature Flag Service](https://github.com/Anjan50)
-High-performance feature flag service with gRPC/REST APIs and real-time propagation.
-- **Tech:** Go, gRPC, PostgreSQL, Redis, Kafka, Kubernetes
-- **Features:** Dual APIs, real-time propagation, RBAC, comprehensive monitoring
+## Tools I work with
 
-#### [BlockChain Medical Data Sharing](https://blockchain-medical-history.vercel.app/)
-Decentralized healthcare platform for secure patient medical history management.
-- **Tech:** React, Web3.js, Ethereum, Solidity, MongoDB
-- **Features:** Secure data storage, access control, provider integration
+| Area | Tools |
+| :-- | :-- |
+| LLM systems | LangGraph, LangChain, MCP, Ragas, LiteLLM, n8n, OpenAI, Claude, Gemini |
+| Models and serving | PyTorch, TensorFlow, Hugging Face, vLLM, ONNX Runtime, OpenVINO |
+| Data | PostgreSQL, pgvector, Qdrant, Chroma, Redis, BigQuery, DynamoDB, Spark, Airflow |
+| Platform | Kubernetes, Helm, Docker, Terraform, GCP, AWS, GitHub Actions, OpenTelemetry, Grafana |
+| Languages and web | Python, C++, TypeScript, JavaScript, SQL, Bash, FastAPI, Node.js, React, Next.js |
 
-### 🌐 Network Projects
+## Background
 
-#### [Kubernetes Overlay Network Performance Optimization](https://github.com/Anjan50)
-Research on performance optimizations using RPS and RFS for VXLAN-based Calico networks.
-- **Tech:** Kubernetes, VXLAN, Calico, Wireshark, iPerf3, Ansible
-- **Features:** Network benchmarking, flow parallelization, automated testing
+- Master of Science in Computer Science, North Carolina State University
+- Published paper: *Blockchain: Universal Medical Datacare with Personal Healthcare Identity*
+- LeetCode contest rating of 1782, with 500+ problems solved
+- ICC Global Hackathon finalist (team lead)
 
-#### [TCP Cubic vs DCTCP: Congestion Control Analysis](https://github.com/Anjan50)
-Comprehensive analysis using ns-3 network simulator for performance evaluation.
-- **Tech:** ns-3, C++, TCP Cubic, DCTCP, ECN
-- **Features:** Protocol analysis, network simulation, performance metrics
-
----
-
-## 🏆 Achievements
-
-- 🏅 **LeetCode Rating: 1782** (Top 2%) - Solved 500+ problems with consistent contest participation
-- 📄 **Published Research Paper** - "Blockchain: Universal Medical Datacare with Personal Healthcare Identity" (150+ citations)
-- 🏆 **ICC Global Hackathon Finalist** - Led team to finals with 'FanFin' fintech solution
-- 🥇 **University Coding Competition Winner** - Multiple algorithmic problem-solving victories
-
----
-
-## 📚 Education
-
-### **North Carolina State University**
-- **Master of Science, Computer Science & Networking** | *Jan 2024 – May 2025*
-- **GPA:** 3.5/4.0
-- **Key Courses:** Distributed Systems, Cloud Computing, Software Engineering, Algorithms
-
-### **Parul Institute of Engineering & Technology**
-- **Bachelor of Technology, Computer Science & Engineering** |
-- **CGPA:** 8.2/10
-- **Key Courses:** Data Structures & Algorithms, Machine Learning, Cloud Computing, Database Systems
-
----
-
-## 🤝 Let's Connect!
-
-I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
-
-- 📧 **Email:** [adiyora@ncsu.edu](mailto:adiyora@ncsu.edu)
-- 💼 **LinkedIn:** [linkedin.com/in/anjandiyora](https://linkedin.com/in/anjandiyora)
-- 🐦 **Twitter:** [@diyoraanjan](https://twitter.com/diyoraanjan)
-- 💻 **LeetCode:** [leetcode.com/u/an_diyora](https://leetcode.com/u/an_diyora/)
-
----
-
-<div align="center">
-
-### ⚡ Fun Fact
-*"In the vast tapestry of existence, I navigate as a seeker of digital harmony, weaving code into the fabric of reality."*
-
-**Thanks for visiting!** ⭐
-
-![Profile Views](https://komarev.com/ghpvc/?username=Anjan50&color=58A6FF&style=flat-square)
-
-</div>
-
+If you're hiring for this kind of work, [send me an email](mailto:diyoraanjan%2Bcareers@gmail.com).
