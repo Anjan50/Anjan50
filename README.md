@@ -7,7 +7,7 @@
 Most AI projects do not fail in the demo. They fail when someone has to trust the answer.
 I work on that part: search that shows its sources, agents that ask when they are unsure, and platforms that keep running when a provider does not.
 
-**Plano, Texas. Open to software engineering and AI platform roles.**
+**Plano, Texas. Open to software engineering, Java backend and AI platform roles.**
 
 <a href="https://linkedin.com/in/anjandiyora"><img src="assets/social/linkedin.svg" height="34" alt="LinkedIn"></a> <a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/social/email-me.svg" height="34" alt="Email me"></a> <a href="https://leetcode.com/u/an_diyora/"><img src="assets/social/leetcode.svg" height="34" alt="LeetCode"></a> <a href="https://x.com/DiyoraAnjan"><img src="assets/social/x.svg" height="34" alt="X"></a>
 
@@ -32,6 +32,33 @@ I start with the people who will use the system, and I decide early what it shou
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/mcp.svg"><img src="assets/work/mcp.svg" width="416" alt="Systems for agents. MCP servers for live data. Agents and non-engineers can request reports without anyone writing custom code."></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/cost.svg"><img src="assets/work/cost.svg" width="416" alt="Leaner LLM operations. Cost is visible on every model call. Tracing, semantic caching and model fallbacks keep spend and response time under control."></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/people.svg"><img src="assets/work/people.svg" width="416" alt="Tools people use. Adopted by the teams they were built for. I sit with production and quality teams and turn their workflows into tested tools."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/erp.svg"><img src="assets/work/erp.svg" width="416" alt="ERP automation. Connected: factory systems and the ERP. Java and Spring Boot services keep test stations and quality records in step with Manex."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/rules.svg"><img src="assets/work/rules.svg" width="416" alt="Business rules in Java. Tested: before anyone relies on it. Spreadsheet benefit rules became Spring Boot code that a team can read, test and change."></picture>
+</p>
+
+## <img src="assets/icons/coffee.svg" width="26" height="26" alt=""> &nbsp;Java and Spring Boot
+
+I use Java where the rules must be exact and easy to check.
+
+- **Benefits rules (contract).** I moved benefit decisions out of large spreadsheets and into Spring Boot code. Questionnaire answers decide which factors apply, and the service combines them into one result. Automated tests cover the difficult combinations.
+- **Electronics manufacturing.** I build Spring Boot services that connect test stations and quality records to the Manex ERP system. I automate the routine updates, and I fix the integration when it breaks.
+- **Healthcare claims.** Part of my work was in Java: Spring Boot services that check claims against business rules.
+
+I also built two finance applications on public company filings. Both run today, and I am still improving them. The code is not public yet. Select a card to ask for access.
+
+<p align="center">
+<a href="mailto:diyoraanjan%2Bcareers@gmail.com?subject=Access%20request%3A%20FinScope"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/java/finscope.svg"><img src="assets/java/finscope.svg" width="416" alt="FinScope. Reads public SEC filings, calculates ratios, compares companies and sends an alert for new filings. Every figure links to its source."></picture></a>
+<a href="mailto:diyoraanjan%2Bcareers@gmail.com?subject=Access%20request%3A%20RiskLedger"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/java/riskledger.svg"><img src="assets/java/riskledger.svg" width="416" alt="RiskLedger. A risk score out of 100: interest coverage 25, debt to revenue 20, debt to equity 15, net margin 15, revenue growth 15, current ratio 10. A simplified formula for demonstration, not a credit rating."></picture></a>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/java.svg"><img src="assets/tech/java.svg" height="88" alt="Java"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/spring-boot.svg"><img src="assets/tech/spring-boot.svg" height="88" alt="Spring Boot"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/spring-security.svg"><img src="assets/tech/spring-security.svg" height="88" alt="Spring Security"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/hibernate.svg"><img src="assets/tech/hibernate.svg" height="88" alt="Hibernate"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/maven.svg"><img src="assets/tech/maven.svg" height="88" alt="Maven"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/junit-5.svg"><img src="assets/tech/junit-5.svg" height="88" alt="JUnit 5"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/openapi.svg"><img src="assets/tech/openapi.svg" height="88" alt="OpenAPI"></picture>
 </p>
 
 ## <img src="assets/icons/lock.svg" width="26" height="26" alt=""> &nbsp;Private projects
@@ -98,6 +125,19 @@ Four changes merged in December 2026, in projects I do not own. Each one was rev
 
 ## <img src="assets/icons/wrench.svg" width="26" height="26" alt=""> &nbsp;Tools I work with
 
+**Java and backend**
+
+The core Java tools are shown above. I also work with these:
+
+<p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/groovy.svg"><img src="assets/tech/groovy.svg" height="88" alt="Groovy"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/grails.svg"><img src="assets/tech/grails.svg" height="88" alt="Grails"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/gsp.svg"><img src="assets/tech/gsp.svg" height="88" alt="GSP"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/spock.svg"><img src="assets/tech/spock.svg" height="88" alt="Spock"></picture>
+</p>
+
+REST APIs, service integration, schedulers, business-rule engines, document processing, data parsing, flat files, legacy modernization, component-based UI, unit and integration testing, production support.
+
 **AI and LLM systems**
 
 <p>
@@ -125,6 +165,9 @@ Four changes merged in December 2026, in projects I do not own. Each one was rev
 
 <p>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/postgresql.svg"><img src="assets/tech/postgresql.svg" height="88" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/mysql.svg"><img src="assets/tech/mysql.svg" height="88" alt="MySQL"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/sql.svg"><img src="assets/tech/sql.svg" height="88" alt="SQL"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/elasticsearch.svg"><img src="assets/tech/elasticsearch.svg" height="88" alt="Elasticsearch"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/redis.svg"><img src="assets/tech/redis.svg" height="88" alt="Redis"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/qdrant.svg"><img src="assets/tech/qdrant.svg" height="88" alt="Qdrant"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/bigquery.svg"><img src="assets/tech/bigquery.svg" height="88" alt="BigQuery"></picture>
@@ -148,6 +191,9 @@ Four changes merged in December 2026, in projects I do not own. Each one was rev
 
 <p>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/github-ci.svg"><img src="assets/tech/github-ci.svg" height="88" alt="GitHub CI"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/jenkins.svg"><img src="assets/tech/jenkins.svg" height="88" alt="Jenkins"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/git.svg"><img src="assets/tech/git.svg" height="88" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/jira.svg"><img src="assets/tech/jira.svg" height="88" alt="Jira"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/telemetry.svg"><img src="assets/tech/telemetry.svg" height="88" alt="Telemetry"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/prometheus.svg"><img src="assets/tech/prometheus.svg" height="88" alt="Prometheus"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/grafana.svg"><img src="assets/tech/grafana.svg" height="88" alt="Grafana"></picture>
@@ -156,6 +202,7 @@ Four changes merged in December 2026, in projects I do not own. Each one was rev
 **Languages**
 
 <p>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/java.svg"><img src="assets/tech/java.svg" height="88" alt="Java"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/python.svg"><img src="assets/tech/python.svg" height="88" alt="Python"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/cpp.svg"><img src="assets/tech/cpp.svg" height="88" alt="C++"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/typescript.svg"><img src="assets/tech/typescript.svg" height="88" alt="TypeScript"></picture>
