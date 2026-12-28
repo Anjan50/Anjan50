@@ -1,8 +1,8 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg"><img src="assets/banner.svg" width="100%" alt="Anjan Diyora, software engineer. An animated map of skills in four clusters: retrieval, agents, inference and platform. A search query lands and the nearest skills light up."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg"><img src="assets/banner.svg" width="100%" alt="Anjan Diyora, software engineer. AI systems and Java backend services, with Java and Spring Boot. An animated map of skills in four clusters: Java backend, retrieval, agents and inference. A search query lands and the nearest skills light up."></picture>
 
 <div align="center">
 
-### I build AI that people can check, correct and rely on.
+### I build AI that people can check, and the Java and Python services behind it.
 
 Most AI projects do not fail in the demo. They fail when someone has to trust the answer.
 I work on that part: search that shows its sources, agents that ask when they are unsure, and platforms that keep running when a provider does not.
