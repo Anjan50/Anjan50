@@ -85,6 +85,17 @@ These repositories are public. Select a card to open the code.
 <a href="mailto:diyoraanjan%2Bcareers@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/private.svg"><img src="assets/repos/private.svg" width="416" alt="More in private. Four larger systems are shown above. Email me for a walkthrough of the code. Built with LangGraph, vLLM, PyTorch."></picture></a>
 </p>
 
+## <img src="assets/icons/git-merge.svg" width="26" height="26" alt=""> &nbsp;Open source contributions
+
+Four changes merged in December 2026, in projects I do not own. Each one was reviewed and accepted by the people who run them. Select a card to read the pull request.
+
+<p align="center">
+<a href="https://github.com/msoedov/agentic_security/pull/710"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/prs/agentic-security.svg"><img src="assets/prs/agentic-security.svg" width="416" alt="Merged into agentic_security, about 2,100 stars. A scan that passed by mistake. A wrong address returned an empty reply, and the scanner counted it as a pass. It now reports an error and says to check the address."></picture></a>
+<a href="https://github.com/chunkhound/chunkhound/pull/791"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/prs/chunkhound-lines.svg"><img src="assets/prs/chunkhound-lines.svg" width="416" alt="Merged into chunkhound, about 1,500 stars. PDF line numbers that drifted. Short pages were counted twice, so later references pointed to the wrong lines. I fixed the count and added a test that fails without the fix."></picture></a>
+<a href="https://github.com/chunkhound/chunkhound/pull/789"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/prs/chunkhound-tests.svg"><img src="assets/prs/chunkhound-tests.svg" width="416" alt="Merged into chunkhound, about 1,500 stars. Tests that could not fail. Four PDF tests passed even when the parser returned nothing. I rewrote them, then broke the parser in five ways to prove they catch it."></picture></a>
+<a href="https://github.com/reticlehq/reticle/pull/2780"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/prs/reticle.svg"><img src="assets/prs/reticle.svg" width="416" alt="Merged into reticle, about 1,400 stars. Finishing a stalled contribution. Another contributor's feature had closed with conflicts. I brought it up to date, kept their credit, and blocked a combination that could not work."></picture></a>
+</p>
+
 ## <img src="assets/icons/wrench.svg" width="26" height="26" alt=""> &nbsp;Tools I work with
 
 **AI and LLM systems**
