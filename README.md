@@ -1,173 +1,181 @@
-<img src="assets/banner.svg" width="100%" alt="Anjan Diyora, software engineer. An animated map of skills in four clusters: retrieval, agents, inference and platform. A search query lands and the nearest skills light up.">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg"><img src="assets/banner.svg" width="100%" alt="Anjan Diyora, software engineer. An animated map of skills in four clusters: retrieval, agents, inference and platform. A search query lands and the nearest skills light up."></picture>
 
 <div align="center">
 
-### 👋 Software Engineer building AI that people rely on at work
+### I build AI that people can check, correct and rely on.
 
-🔎 **RAG that cites its sources** &nbsp; 🤖 **Agents that know when to ask** &nbsp; ⚙️ **Platforms that stay up**
+Most AI projects do not fail in the demo. They fail when someone has to trust the answer.
+I work on that part: search that shows its sources, agents that ask when they are unsure, and platforms that keep running when a provider does not.
 
-📍 Plano, Texas &nbsp; 💼 **Open to software engineering and AI platform roles**
+**Plano, Texas. Open to software engineering and AI platform roles.**
 
-<a href="https://linkedin.com/in/anjandiyora"><img src="assets/social/linkedin.svg" height="46" alt="LinkedIn"></a> <a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/social/email-me.svg" height="46" alt="Email me"></a> <a href="https://leetcode.com/u/an_diyora/"><img src="assets/social/leetcode.svg" height="46" alt="LeetCode"></a> <a href="https://x.com/DiyoraAnjan"><img src="assets/social/x.svg" height="46" alt="X"></a>
+<a href="https://linkedin.com/in/anjandiyora"><img src="assets/social/linkedin.svg" height="34" alt="LinkedIn"></a> <a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/social/email-me.svg" height="34" alt="Email me"></a> <a href="https://leetcode.com/u/an_diyora/"><img src="assets/social/leetcode.svg" height="34" alt="LeetCode"></a> <a href="https://x.com/DiyoraAnjan"><img src="assets/social/x.svg" height="34" alt="X"></a>
 
 </div>
 
-## <img src="assets/icons/chart-no-axes-combined.svg" width="32" height="32" alt=""> &nbsp;Measured results
+## <img src="assets/icons/chart-no-axes-combined.svg" width="26" height="26" alt=""> &nbsp;Project results
 
-<img src="assets/results.svg" width="100%" alt="Reduced: document lookup time 60%, manual failure triage 40%, LLM spend 35%, regression test cycle 30%, p50 inference latency 2.6x faster. Raised: grounded-answer accuracy from 71% to 89%, recall@5 by 22%, training throughput 1.8x, pod network throughput up to 24%.">
+These come from my own projects and research, each measured against its starting point.
 
-## <img src="assets/icons/rocket.svg" width="32" height="32" alt=""> &nbsp;Shipped in production
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/results.svg"><img src="assets/results.svg" width="100%" alt="Project results. Training speed 1.8x and response time 2.6x faster in Tensorforge. Search quality, measured as recall@5, 22% better in Groundwork. Network throughput up to 24% higher in the Kubernetes study."></picture>
 
-<img src="assets/trace.svg" width="100%" alt="One question passes through the gateway, dense and keyword search, reranking and cited generation, with human review if unsure. p95 latency is under 2.5 seconds.">
+## <img src="assets/icons/rocket.svg" width="26" height="26" alt=""> &nbsp;What I have delivered at work
 
-<p align="center">
-<img src="assets/work/cite.svg" width="416" alt="Cited answers. 60% less time finding documents. Hybrid search over work instructions and standards. Each change passes an evaluation gate first.">
-<img src="assets/work/triage.svg" width="416" alt="Failure triage agents. 40% less manual triage. LangGraph agents draft the likely root cause. Unsure cases go to a person.">
-<img src="assets/work/json.svg" width="416" alt="Documents to data. 15,000+ records a month. Logs, PDFs and claims become validated JSON. Mismatches are flagged for human review.">
-<img src="assets/work/mcp.svg" width="416" alt="Systems for agents. MCP servers for live data. Agents and non-engineers can request reports without anyone writing custom code.">
-<img src="assets/work/cost.svg" width="416" alt="Leaner LLM operations. 35% lower LLM spend. Tracing, semantic caching and model fallbacks, with p95 latency under 2.5 seconds.">
-<img src="assets/work/people.svg" width="416" alt="Tools people use. 50+ daily users. I sit with production and quality teams and turn their workflows into tested tools.">
-</p>
+I start with the people who will use the system, and I decide early what it should do when it is wrong. In the flow below, every step is recorded, and unclear answers go to a person.
 
-## <img src="assets/icons/lock.svg" width="32" height="32" alt=""> &nbsp;Private projects, open for a walkthrough
-
-> 🔐 The code for these four is private and still in progress. The diagrams show how each one is built, and the screens are mockups.
-
-### 🎼 Conductor: multi-agent workflow platform
-
-A planner splits the job and routes each part to a **specialist agent**. Runs survive a crash, and **a person steps in** when confidence drops.
-
-<img src="assets/conductor.svg" width="100%" alt="Conductor architecture: planner, tool, research and code agents, shared memory and durable runs, beside a mockup of the human review console.">
-
-<img src="assets/chips/langgraph.svg" height="34" alt="LangGraph"> <img src="assets/chips/mcp.svg" height="34" alt="MCP"> <img src="assets/chips/postgresql.svg" height="34" alt="PostgreSQL"> <img src="assets/chips/chroma.svg" height="34" alt="Chroma"> <img src="assets/chips/redis.svg" height="34" alt="Redis"> <img src="assets/chips/celery.svg" height="34" alt="Celery"> <img src="assets/chips/react.svg" height="34" alt="React">
-
-### 🔍 Groundwork: hybrid search RAG engine
-
-Answers questions over internal documents and **shows the passage behind each claim**. Hybrid search with reranking improved **recall@5 by 22%** over dense search alone.
-
-<img src="assets/groundwork.svg" width="100%" alt="Groundwork pipeline: parse, chunk, dense and keyword search, reciprocal rank fusion, rerank, answer. Below it, a mockup of a cited answer with its sources.">
-
-<img src="assets/chips/unstructured.svg" height="34" alt="Unstructured"> <img src="assets/chips/pgvector.svg" height="34" alt="pgvector"> <img src="assets/chips/qdrant.svg" height="34" alt="Qdrant"> <img src="assets/chips/bm25.svg" height="34" alt="BM25"> <img src="assets/chips/ragas.svg" height="34" alt="Ragas"> <img src="assets/chips/kubernetes.svg" height="34" alt="Kubernetes">
-
-### 🔀 Switchboard: LLM gateway and inference platform
-
-Every model call goes through **one endpoint** with budgets, rate limits and tracing. If a provider goes down, **requests move to another**.
-
-<img src="assets/switchboard.svg" width="100%" alt="Switchboard: apps, agents and batch jobs call one gateway, which fails over from a throttled provider to a healthy one across OpenAI, Anthropic, Ollama and self-hosted vLLM.">
-
-<img src="assets/chips/litellm.svg" height="34" alt="LiteLLM"> <img src="assets/chips/vllm.svg" height="34" alt="vLLM"> <img src="assets/chips/google-cloud.svg" height="34" alt="Google Cloud"> <img src="assets/chips/helm.svg" height="34" alt="Helm"> <img src="assets/chips/terraform.svg" height="34" alt="Terraform"> <img src="assets/chips/opentelemetry.svg" height="34" alt="OpenTelemetry"> <img src="assets/chips/prometheus.svg" height="34" alt="Prometheus"> <img src="assets/chips/grafana.svg" height="34" alt="Grafana">
-
-### 🔥 Tensorforge: distributed training and inference
-
-Found where a multi-GPU training job lost time and made it **1.8x faster**, then compressed models to answer **2.6x faster** on CPUs.
-
-<img src="assets/tensorforge.svg" width="100%" alt="Tensorforge: 1.8x training throughput across GPUs with DDP and FSDP, and 2.6x faster p50 latency after ONNX export, operator fusion and INT8 quantization.">
-
-<img src="assets/chips/pytorch.svg" height="34" alt="PyTorch"> <img src="assets/chips/fsdp.svg" height="34" alt="FSDP"> <img src="assets/chips/onnx.svg" height="34" alt="ONNX"> <img src="assets/chips/openvino.svg" height="34" alt="OpenVINO">
-
-## <img src="assets/icons/code-xml.svg" width="32" height="32" alt=""> &nbsp;Code you can read now
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/trace.svg"><img src="assets/trace.svg" width="100%" alt="One question passes through the gateway, dense and keyword search, reranking and cited generation, with human review if unsure."></picture>
 
 <p align="center">
-<a href="https://github.com/Anjan50/coverai"><img src="assets/repos/coverai.svg" width="416" alt="CoverAI. Tailored cover letters through OpenAI, Gemini or Claude, behind one provider layer. Built with React, TypeScript, Vite."></a>
-<a href="https://github.com/Anjan50/accel-overlay-nw"><img src="assets/repos/overlay.svg" width="416" alt="Kubernetes networking. Team research on kernel packet steering: up to 24% more throughput. Built with Linux, Kubernetes, Helm."></a>
-<a href="https://github.com/Anjan50/Docs-Style-Collaboration-Service"><img src="assets/repos/editor.svg" width="416" alt="Collaborative editor. Live multi-user editing over WebSockets, like a small Google Docs. Built with Python, React, DynamoDB."></a>
-<a href="https://github.com/Anjan50/Product-Reviews-ETL---Analytics"><img src="assets/repos/reviews.svg" width="416" alt="Product reviews pipeline. Distributed batch ETL and analytics on Amazon reviews. Built with Spark, Airflow, Hadoop."></a>
-<a href="https://github.com/Anjan50/Distributed-Book-Recommender"><img src="assets/repos/books.svg" width="416" alt="GenAI book recommender. Describe a book in plain words and vector search finds it. Built with LLMs, Python, Gradio."></a>
-<a href="https://github.com/Anjan50/Intelligent-Agent-Pathfinding-Using-Behavior-Trees-and-Machine-Learning"><img src="assets/repos/game.svg" width="416" alt="Game AI agents. Pathfinding, behavior trees and learned decision trees. Built with C++, Python."></a>
-<a href="https://github.com/Anjan50/tcp-dctcp-network-analysis"><img src="assets/repos/tcp.svg" width="416" alt="TCP Cubic vs DCTCP. Simulates congestion control when flows compete for a link. Built with C++, ns-3."></a>
-<a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/repos/private.svg" width="416" alt="More in private. Four larger systems are shown above. Email me for a walkthrough of the code. Built with LangGraph, vLLM, PyTorch."></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/cite.svg"><img src="assets/work/cite.svg" width="416" alt="Cited answers. Every answer shows its page. Hybrid search over work instructions and standards. Each change passes an evaluation gate first."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/triage.svg"><img src="assets/work/triage.svg" width="416" alt="Failure triage agents. A likely cause, ready to review. LangGraph agents draft the likely root cause. Unsure cases go to a person."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/json.svg"><img src="assets/work/json.svg" width="416" alt="Documents to data. Checked before it reaches a system. Logs, PDFs and claims become validated JSON. Mismatches are flagged for human review."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/mcp.svg"><img src="assets/work/mcp.svg" width="416" alt="Systems for agents. MCP servers for live data. Agents and non-engineers can request reports without anyone writing custom code."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/cost.svg"><img src="assets/work/cost.svg" width="416" alt="Leaner LLM operations. Cost is visible on every model call. Tracing, semantic caching and model fallbacks keep spend and response time under control."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/work/people.svg"><img src="assets/work/people.svg" width="416" alt="Tools people use. Adopted by the teams they were built for. I sit with production and quality teams and turn their workflows into tested tools."></picture>
 </p>
 
-## <img src="assets/icons/wrench.svg" width="32" height="32" alt=""> &nbsp;Tech stack
+## <img src="assets/icons/lock.svg" width="26" height="26" alt=""> &nbsp;Private projects
 
-**🧠 AI and LLM systems**
+The code for these four is private and still in progress. The diagrams show how each one is built, and the screens are mockups. [Email me](mailto:diyoraanjan%2Bcareers@gmail.com) and I will walk you through any of them.
+
+### Conductor: multi-agent workflow platform
+
+Long tasks need clear ownership. A planner splits the job and gives each part to a **specialist agent**. If the system crashes, the work resumes. If confidence drops, **a person decides**.
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/conductor.svg"><img src="assets/conductor.svg" width="100%" alt="Conductor architecture: planner, tool, research and code agents, shared memory and durable runs, beside a mockup of the human review console."></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/langgraph.svg"><img src="assets/chips/langgraph.svg" height="34" alt="LangGraph"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/mcp.svg"><img src="assets/chips/mcp.svg" height="34" alt="MCP"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/postgresql.svg"><img src="assets/chips/postgresql.svg" height="34" alt="PostgreSQL"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/chroma.svg"><img src="assets/chips/chroma.svg" height="34" alt="Chroma"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/redis.svg"><img src="assets/chips/redis.svg" height="34" alt="Redis"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/celery.svg"><img src="assets/chips/celery.svg" height="34" alt="Celery"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/react.svg"><img src="assets/chips/react.svg" height="34" alt="React"></picture>
+
+### Groundwork: hybrid search RAG engine
+
+An answer nobody can verify is a risk. Groundwork answers questions over internal documents and **shows the passage behind each claim**. Combining two kinds of search found the right passage more often: **recall@5 improved by 22%** over vector search alone.
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/groundwork.svg"><img src="assets/groundwork.svg" width="100%" alt="Groundwork pipeline: parse, chunk, dense and keyword search, reciprocal rank fusion, rerank, answer. Below it, a mockup of a cited answer with its sources."></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/unstructured.svg"><img src="assets/chips/unstructured.svg" height="34" alt="Unstructured"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/pgvector.svg"><img src="assets/chips/pgvector.svg" height="34" alt="pgvector"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/qdrant.svg"><img src="assets/chips/qdrant.svg" height="34" alt="Qdrant"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/bm25.svg"><img src="assets/chips/bm25.svg" height="34" alt="BM25"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/ragas.svg"><img src="assets/chips/ragas.svg" height="34" alt="Ragas"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/kubernetes.svg"><img src="assets/chips/kubernetes.svg" height="34" alt="Kubernetes"></picture>
+
+### Switchboard: LLM gateway and inference platform
+
+Teams should not each solve cost and downtime on their own. Every model call goes through **one endpoint** with budgets, rate limits and tracing. If a provider goes down, **requests move to another**.
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/switchboard.svg"><img src="assets/switchboard.svg" width="100%" alt="Switchboard: apps, agents and batch jobs call one gateway, which fails over from a throttled provider to a healthy one across OpenAI, Anthropic, Ollama and self-hosted vLLM."></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/litellm.svg"><img src="assets/chips/litellm.svg" height="34" alt="LiteLLM"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/vllm.svg"><img src="assets/chips/vllm.svg" height="34" alt="vLLM"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/google-cloud.svg"><img src="assets/chips/google-cloud.svg" height="34" alt="Google Cloud"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/helm.svg"><img src="assets/chips/helm.svg" height="34" alt="Helm"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/terraform.svg"><img src="assets/chips/terraform.svg" height="34" alt="Terraform"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/opentelemetry.svg"><img src="assets/chips/opentelemetry.svg" height="34" alt="OpenTelemetry"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/prometheus.svg"><img src="assets/chips/prometheus.svg" height="34" alt="Prometheus"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/grafana.svg"><img src="assets/chips/grafana.svg" height="34" alt="Grafana"></picture>
+
+### Tensorforge: distributed training and inference
+
+Before buying more hardware, find out where the time goes. I profiled a multi-GPU training job and made it **1.8x faster**, then compressed models to answer **2.6x faster** on ordinary CPUs.
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tensorforge.svg"><img src="assets/tensorforge.svg" width="100%" alt="Tensorforge: 1.8x training throughput across GPUs with DDP and FSDP, and 2.6x faster p50 latency after ONNX export, operator fusion and INT8 quantization."></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/pytorch.svg"><img src="assets/chips/pytorch.svg" height="34" alt="PyTorch"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/fsdp.svg"><img src="assets/chips/fsdp.svg" height="34" alt="FSDP"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/onnx.svg"><img src="assets/chips/onnx.svg" height="34" alt="ONNX"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/chips/openvino.svg"><img src="assets/chips/openvino.svg" height="34" alt="OpenVINO"></picture>
+
+## <img src="assets/icons/code-xml.svg" width="26" height="26" alt=""> &nbsp;Code you can read now
+
+These repositories are public. Select a card to open the code.
+
+<p align="center">
+<a href="https://github.com/Anjan50/coverai"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/coverai.svg"><img src="assets/repos/coverai.svg" width="416" alt="CoverAI. Tailored cover letters through OpenAI, Gemini or Claude, behind one provider layer. Built with React, TypeScript, Vite."></picture></a>
+<a href="https://github.com/Anjan50/accel-overlay-nw"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/overlay.svg"><img src="assets/repos/overlay.svg" width="416" alt="Kubernetes networking. Team research on kernel packet steering: up to 24% more throughput. Built with Linux, Kubernetes, Helm."></picture></a>
+<a href="https://github.com/Anjan50/Docs-Style-Collaboration-Service"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/editor.svg"><img src="assets/repos/editor.svg" width="416" alt="Collaborative editor. Live multi-user editing over WebSockets, like a small Google Docs. Built with Python, React, DynamoDB."></picture></a>
+<a href="https://github.com/Anjan50/Product-Reviews-ETL---Analytics"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/reviews.svg"><img src="assets/repos/reviews.svg" width="416" alt="Product reviews pipeline. Distributed batch ETL and analytics on Amazon reviews. Built with Spark, Airflow, Hadoop."></picture></a>
+<a href="https://github.com/Anjan50/Distributed-Book-Recommender"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/books.svg"><img src="assets/repos/books.svg" width="416" alt="GenAI book recommender. Describe a book in plain words and vector search finds it. Built with LLMs, Python, Gradio."></picture></a>
+<a href="https://github.com/Anjan50/Intelligent-Agent-Pathfinding-Using-Behavior-Trees-and-Machine-Learning"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/game.svg"><img src="assets/repos/game.svg" width="416" alt="Game AI agents. Pathfinding, behavior trees and learned decision trees. Built with C++, Python."></picture></a>
+<a href="https://github.com/Anjan50/tcp-dctcp-network-analysis"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/tcp.svg"><img src="assets/repos/tcp.svg" width="416" alt="TCP Cubic vs DCTCP. Simulates congestion control when flows compete for a link. Built with C++, ns-3."></picture></a>
+<a href="mailto:diyoraanjan%2Bcareers@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/repos/private.svg"><img src="assets/repos/private.svg" width="416" alt="More in private. Four larger systems are shown above. Email me for a walkthrough of the code. Built with LangGraph, vLLM, PyTorch."></picture></a>
+</p>
+
+## <img src="assets/icons/wrench.svg" width="26" height="26" alt=""> &nbsp;Tools I work with
+
+**AI and LLM systems**
 
 <p>
-<img src="assets/tech/langgraph.svg" height="88" alt="LangGraph">
-<img src="assets/tech/langchain.svg" height="88" alt="LangChain">
-<img src="assets/tech/mcp.svg" height="88" alt="MCP">
-<img src="assets/tech/openai.svg" height="88" alt="OpenAI">
-<img src="assets/tech/claude.svg" height="88" alt="Claude">
-<img src="assets/tech/gemini.svg" height="88" alt="Gemini">
-<img src="assets/tech/n8n.svg" height="88" alt="n8n">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/langgraph.svg"><img src="assets/tech/langgraph.svg" height="88" alt="LangGraph"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/langchain.svg"><img src="assets/tech/langchain.svg" height="88" alt="LangChain"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/mcp.svg"><img src="assets/tech/mcp.svg" height="88" alt="MCP"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/openai.svg"><img src="assets/tech/openai.svg" height="88" alt="OpenAI"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/claude.svg"><img src="assets/tech/claude.svg" height="88" alt="Claude"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/gemini.svg"><img src="assets/tech/gemini.svg" height="88" alt="Gemini"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/n8n.svg"><img src="assets/tech/n8n.svg" height="88" alt="n8n"></picture>
 </p>
 
-**🔥 Models and serving**
+**Models and serving**
 
 <p>
-<img src="assets/tech/pytorch.svg" height="88" alt="PyTorch">
-<img src="assets/tech/tensorflow.svg" height="88" alt="TensorFlow">
-<img src="assets/tech/hugging-face.svg" height="88" alt="Hugging Face">
-<img src="assets/tech/vllm.svg" height="88" alt="vLLM">
-<img src="assets/tech/onnx.svg" height="88" alt="ONNX">
-<img src="assets/tech/openvino.svg" height="88" alt="OpenVINO">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/pytorch.svg"><img src="assets/tech/pytorch.svg" height="88" alt="PyTorch"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/tensorflow.svg"><img src="assets/tech/tensorflow.svg" height="88" alt="TensorFlow"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/hugging-face.svg"><img src="assets/tech/hugging-face.svg" height="88" alt="Hugging Face"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/vllm.svg"><img src="assets/tech/vllm.svg" height="88" alt="vLLM"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/onnx.svg"><img src="assets/tech/onnx.svg" height="88" alt="ONNX"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/openvino.svg"><img src="assets/tech/openvino.svg" height="88" alt="OpenVINO"></picture>
 </p>
 
-**🗄️ Data**
+**Data**
 
 <p>
-<img src="assets/tech/postgresql.svg" height="88" alt="PostgreSQL">
-<img src="assets/tech/redis.svg" height="88" alt="Redis">
-<img src="assets/tech/qdrant.svg" height="88" alt="Qdrant">
-<img src="assets/tech/bigquery.svg" height="88" alt="BigQuery">
-<img src="assets/tech/dynamodb.svg" height="88" alt="DynamoDB">
-<img src="assets/tech/spark.svg" height="88" alt="Spark">
-<img src="assets/tech/airflow.svg" height="88" alt="Airflow">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/postgresql.svg"><img src="assets/tech/postgresql.svg" height="88" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/redis.svg"><img src="assets/tech/redis.svg" height="88" alt="Redis"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/qdrant.svg"><img src="assets/tech/qdrant.svg" height="88" alt="Qdrant"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/bigquery.svg"><img src="assets/tech/bigquery.svg" height="88" alt="BigQuery"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/dynamodb.svg"><img src="assets/tech/dynamodb.svg" height="88" alt="DynamoDB"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/spark.svg"><img src="assets/tech/spark.svg" height="88" alt="Spark"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/airflow.svg"><img src="assets/tech/airflow.svg" height="88" alt="Airflow"></picture>
 </p>
 
-**☁️ Cloud and platform**
+**Cloud and platform**
 
 <p>
-<img src="assets/tech/kubernetes.svg" height="88" alt="Kubernetes">
-<img src="assets/tech/docker.svg" height="88" alt="Docker">
-<img src="assets/tech/helm.svg" height="88" alt="Helm">
-<img src="assets/tech/terraform.svg" height="88" alt="Terraform">
-<img src="assets/tech/aws.svg" height="88" alt="AWS">
-<img src="assets/tech/google-cloud.svg" height="88" alt="Google Cloud">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/kubernetes.svg"><img src="assets/tech/kubernetes.svg" height="88" alt="Kubernetes"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/docker.svg"><img src="assets/tech/docker.svg" height="88" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/helm.svg"><img src="assets/tech/helm.svg" height="88" alt="Helm"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/terraform.svg"><img src="assets/tech/terraform.svg" height="88" alt="Terraform"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/aws.svg"><img src="assets/tech/aws.svg" height="88" alt="AWS"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/google-cloud.svg"><img src="assets/tech/google-cloud.svg" height="88" alt="Google Cloud"></picture>
 </p>
 
-**📈 CI and observability**
+**CI and observability**
 
 <p>
-<img src="assets/tech/github-ci.svg" height="88" alt="GitHub CI">
-<img src="assets/tech/telemetry.svg" height="88" alt="Telemetry">
-<img src="assets/tech/prometheus.svg" height="88" alt="Prometheus">
-<img src="assets/tech/grafana.svg" height="88" alt="Grafana">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/github-ci.svg"><img src="assets/tech/github-ci.svg" height="88" alt="GitHub CI"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/telemetry.svg"><img src="assets/tech/telemetry.svg" height="88" alt="Telemetry"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/prometheus.svg"><img src="assets/tech/prometheus.svg" height="88" alt="Prometheus"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/grafana.svg"><img src="assets/tech/grafana.svg" height="88" alt="Grafana"></picture>
 </p>
 
-**💻 Languages**
+**Languages**
 
 <p>
-<img src="assets/tech/python.svg" height="88" alt="Python">
-<img src="assets/tech/cpp.svg" height="88" alt="C++">
-<img src="assets/tech/typescript.svg" height="88" alt="TypeScript">
-<img src="assets/tech/javascript.svg" height="88" alt="JavaScript">
-<img src="assets/tech/bash.svg" height="88" alt="Bash">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/python.svg"><img src="assets/tech/python.svg" height="88" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/cpp.svg"><img src="assets/tech/cpp.svg" height="88" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/typescript.svg"><img src="assets/tech/typescript.svg" height="88" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/javascript.svg"><img src="assets/tech/javascript.svg" height="88" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/bash.svg"><img src="assets/tech/bash.svg" height="88" alt="Bash"></picture>
 </p>
 
-**🌐 Web and APIs**
+**Web and APIs**
 
 <p>
-<img src="assets/tech/fastapi.svg" height="88" alt="FastAPI">
-<img src="assets/tech/node-js.svg" height="88" alt="Node.js">
-<img src="assets/tech/react.svg" height="88" alt="React">
-<img src="assets/tech/next-js.svg" height="88" alt="Next.js">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/fastapi.svg"><img src="assets/tech/fastapi.svg" height="88" alt="FastAPI"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/node-js.svg"><img src="assets/tech/node-js.svg" height="88" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/react.svg"><img src="assets/tech/react.svg" height="88" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/next-js.svg"><img src="assets/tech/next-js.svg" height="88" alt="Next.js"></picture>
 </p>
 
-## <img src="assets/icons/shield-check.svg" width="32" height="32" alt=""> &nbsp;How this profile is built
+## <img src="assets/icons/shield-check.svg" width="26" height="26" alt=""> &nbsp;How this profile is built
 
 [![Profile checks](https://github.com/Anjan50/Anjan50/actions/workflows/profile.yml/badge.svg)](https://github.com/Anjan50/Anjan50/actions/workflows/profile.yml) [![CodeQL](https://github.com/Anjan50/Anjan50/actions/workflows/codeql.yml/badge.svg)](https://github.com/Anjan50/Anjan50/actions/workflows/codeql.yml)
 
-I run this page like a small production repo. **Click any card to see it working.**
+I hold this page to the same standard as production work: every change is checked, and every image is signed. Select a card to see how.
 
 <p align="center">
-<a href="https://github.com/Anjan50/Anjan50/attestations"><img src="assets/build/signed.svg" width="416" alt="Signed artwork. Attestations prove each image came from this repo, with no stored signing keys."></a>
-<a href="https://github.com/Anjan50/Anjan50/blob/main/.github/workflows/profile.yml"><img src="assets/build/workflows.svg" width="416" alt="Least-privilege workflows. Actions are pinned to commit SHAs. Each job gets only the permissions it needs."></a>
-<a href="https://github.com/Anjan50/Anjan50/blob/main/AGENTS.md"><img src="assets/build/agents.svg" width="416" alt="Agent-ready repo. AGENTS.md sets the rules for coding agents, alongside a custom review agent."></a>
-<a href="https://github.com/Anjan50/Anjan50/blob/main/scripts/check_profile.py"><img src="assets/build/quality.svg" width="416" alt="Automated quality gate. Every push checks links, alt text and motion settings. A weekly run finds dead links."></a>
+<a href="https://github.com/Anjan50/Anjan50/attestations"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/build/signed.svg"><img src="assets/build/signed.svg" width="416" alt="Signed artwork. Attestations prove each image came from this repo, with no stored signing keys."></picture></a>
+<a href="https://github.com/Anjan50/Anjan50/blob/main/.github/workflows/profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/build/workflows.svg"><img src="assets/build/workflows.svg" width="416" alt="Least-privilege workflows. Actions are pinned to commit SHAs. Each job gets only the permissions it needs."></picture></a>
+<a href="https://github.com/Anjan50/Anjan50/blob/main/AGENTS.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/build/agents.svg"><img src="assets/build/agents.svg" width="416" alt="Agent-ready repo. AGENTS.md sets the rules for coding agents, alongside a custom review agent."></picture></a>
+<a href="https://github.com/Anjan50/Anjan50/blob/main/scripts/check_profile.py"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/build/quality.svg"><img src="assets/build/quality.svg" width="416" alt="Automated quality gate. Every push checks links, alt text and motion settings. A weekly run finds dead links."></picture></a>
 </p>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B4550','primaryTextColor':'#FFFFFF','primaryBorderColor':'#2F7683','lineColor':'#768390','edgeLabelBackground':'#0B4550','tertiaryTextColor':'#FFFFFF'}}}%%
 flowchart LR
   A[Push] --> B[Check images,<br/>alt text and links]
   A --> C[CodeQL scan]
@@ -178,7 +186,7 @@ flowchart LR
 ```
 
 <details>
-<summary><b>🔏 Verify the signature yourself</b></summary>
+<summary><b>Verify a signature yourself</b></summary>
 
 ```bash
 gh repo clone Anjan50/Anjan50 && cd Anjan50
@@ -187,17 +195,19 @@ gh attestation verify assets/banner.svg --repo Anjan50/Anjan50
 
 </details>
 
-## <img src="assets/icons/graduation-cap.svg" width="32" height="32" alt=""> &nbsp;Background
+## <img src="assets/icons/graduation-cap.svg" width="26" height="26" alt=""> &nbsp;Background
 
-- 🎓 **Master of Science in Computer Science**, North Carolina State University
-- 📄 **Published paper:** *Blockchain: Universal Medical Datacare with Personal Healthcare Identity*
-- 🧩 **LeetCode contest rating of 1782**, with 500+ problems solved
-- 🏆 **ICC Global Hackathon finalist**, as team lead
+- **Master of Science in Computer Science**, North Carolina State University
+- **Published paper:** *Blockchain: Universal Medical Datacare with Personal Healthcare Identity*
+- **LeetCode contest rating of 1782**, with 500+ problems solved
+- **ICC Global Hackathon finalist**, as team lead
 
 <div align="center">
 
-### 💬 Hiring for this kind of work? Let's talk.
+### Tell me what is slowing your team down.
 
-<a href="https://linkedin.com/in/anjandiyora"><img src="assets/social/linkedin.svg" height="46" alt="LinkedIn"></a> <a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/social/email-me.svg" height="46" alt="Email me"></a> <a href="https://leetcode.com/u/an_diyora/"><img src="assets/social/leetcode.svg" height="46" alt="LeetCode"></a> <a href="https://x.com/DiyoraAnjan"><img src="assets/social/x.svg" height="46" alt="X"></a>
+Send a job description, or just the problem behind it.
+
+<a href="https://linkedin.com/in/anjandiyora"><img src="assets/social/linkedin.svg" height="34" alt="LinkedIn"></a> <a href="mailto:diyoraanjan%2Bcareers@gmail.com"><img src="assets/social/email-me.svg" height="34" alt="Email me"></a> <a href="https://leetcode.com/u/an_diyora/"><img src="assets/social/leetcode.svg" height="34" alt="LeetCode"></a> <a href="https://x.com/DiyoraAnjan"><img src="assets/social/x.svg" height="34" alt="X"></a>
 
 </div>

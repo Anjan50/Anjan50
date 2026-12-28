@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 IMG = re.compile(r"<img\b[^>]*>")
+SOURCE = re.compile(r'<source\b[^>]*srcset="(assets/[^"]+)"')
 ATTR = re.compile(r'(\w+)="([^"]*)"')
 REPO_LINK = re.compile(r"https://github\.com/Anjan50/[\w.-]+")
 
@@ -29,6 +30,10 @@ def check_images(readme: str) -> list[str]:
             used.add(src)
             if not (ROOT / src).is_file():
                 errors.append(f"{src}: file is missing")
+    for src in SOURCE.findall(readme):  # light-theme versions
+        used.add(src)
+        if not (ROOT / src).is_file():
+            errors.append(f"{src}: file is missing")
     for path in (ROOT / "assets").rglob("*.svg"):
         name = path.relative_to(ROOT).as_posix()
         if name not in used:

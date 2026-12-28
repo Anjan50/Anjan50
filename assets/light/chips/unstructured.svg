@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="34" viewBox="0 0 143 34" role="img"><title>Unstructured</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6F8FA"/><stop offset="1" stop-color="#F6F8FA"/></linearGradient><linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B4550"/><stop offset="1" stop-color="#9A6700"/></linearGradient></defs><rect x="1" y="1" width="141" height="32" rx="16" fill="url(#g)" stroke="#D1D9E0"/><g transform="translate(13 8.5) scale(0.7083333333333334)" fill="none" stroke="#00809A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g><text x="37" y="22" font-size="14" font-weight="600" fill="#1F2328" font-family="Segoe UI,Helvetica Neue,Helvetica,Arial,sans-serif">Unstructured</text></svg>
