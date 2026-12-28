@@ -175,7 +175,6 @@ I hold this page to the same standard as production work: every change is checke
 </p>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B4550','primaryTextColor':'#FFFFFF','primaryBorderColor':'#2F7683','lineColor':'#768390','edgeLabelBackground':'#0B4550','tertiaryTextColor':'#FFFFFF'}}}%%
 flowchart LR
   A[Push] --> B[Check images,<br/>alt text and links]
   A --> C[CodeQL scan]
@@ -183,6 +182,7 @@ flowchart LR
   D --> E[Public attestation]
   F[Dependabot] -->|monthly updates| A
   G[Review agent] -->|reads AGENTS.md| A
+  classDef default fill:#0B4550,stroke:#2F7683,color:#FFFFFF
 ```
 
 <details>
