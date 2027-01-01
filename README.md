@@ -44,11 +44,11 @@ I use Java where the rules must be exact and easy to check.
 - **Electronics manufacturing.** I build Spring Boot services that connect test stations and quality records to the Manex ERP system. I automate the routine updates, and I fix the integration when it breaks.
 - **Healthcare claims.** Part of my work was in Java: Spring Boot services that check claims against business rules.
 
-I also built two finance applications on public company filings. Both run today, and I am still improving them. The code is not public yet. Select a card to ask for access.
+I also built two finance applications on public company filings. Both run today, and I am still improving them. The code is public, and each repository has a short video tour. Select a card to open it, or try the [RiskLedger demo](https://riskledger-7kct.onrender.com) without an account. The demo server sleeps when idle, so the first visit can take a minute.
 
 <p align="center">
-<a href="mailto:diyoraanjan%2Bcareers@gmail.com?subject=Access%20request%3A%20FinScope"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/java/finscope.svg"><img src="assets/java/finscope.svg" width="416" alt="FinScope. Reads public SEC filings, calculates ratios, compares companies and sends an alert for new filings. Every figure links to its source."></picture></a>
-<a href="mailto:diyoraanjan%2Bcareers@gmail.com?subject=Access%20request%3A%20RiskLedger"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/java/riskledger.svg"><img src="assets/java/riskledger.svg" width="416" alt="RiskLedger. A risk score out of 100: interest coverage 25, debt to revenue 20, debt to equity 15, net margin 15, revenue growth 15, current ratio 10. A simplified formula for demonstration, not a credit rating."></picture></a>
+<a href="https://github.com/Anjan50/finscope"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/java/finscope.svg"><img src="assets/java/finscope.svg" width="416" alt="FinScope. Reads public SEC filings, calculates ratios, compares companies and sends an alert for new filings. Every figure links to its source."></picture></a>
+<a href="https://github.com/Anjan50/riskledger"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/java/riskledger.svg"><img src="assets/java/riskledger.svg" width="416" alt="RiskLedger. A risk score out of 100: interest coverage 25, debt to revenue 20, debt to equity 15, net margin 15, revenue growth 15, current ratio 10. A simplified formula for demonstration, not a credit rating."></picture></a>
 </p>
 
 <p>
@@ -60,6 +60,18 @@ I also built two finance applications on public company filings. Both run today,
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/junit-5.svg"><img src="assets/tech/junit-5.svg" height="88" alt="JUnit 5"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/openapi.svg"><img src="assets/tech/openapi.svg" height="88" alt="OpenAPI"></picture>
 </p>
+
+## <img src="assets/icons/globe.svg" width="26" height="26" alt=""> &nbsp;Live projects
+
+These three are running now, with fresh data most days. Select a card to open the site.
+
+<p align="center">
+<a href="https://anjan50.github.io/capitolpulse/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/capitolpulse.svg"><img src="assets/live/capitolpulse.svg" width="416" alt="CapitolPulse. Reads US House stock trade filings and compares them with the market. From February 2023 to December 31, 2026, $10,000 in an S&amp;P 500 fund became $18,189, and copying every purchase became $14,483."></picture></a>
+<a href="https://anjan50.github.io/paper-bell/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/paper-bell.svg"><img src="assets/live/paper-bell.svg" width="416" alt="Paper Bell. An AI trades $100,000 of pretend money for 40 trading days on real S&amp;P 500 prices. It records its reason, exit price and confidence before each trade, and every result stays public."></picture></a>
+<a href="https://claudehunt.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/claudehunt.svg"><img src="assets/live/claudehunt.svg" width="416" alt="ClaudeHunt. A daily guide to what people make with Claude: new finds, skills with security scans, lessons in pictures and prompts to copy. An unofficial community project."></picture></a>
+</p>
+
+Code: [CapitolPulse](https://github.com/Anjan50/capitolpulse) (Python, FastAPI, Next.js), [Paper Bell](https://github.com/Anjan50/paper-bell) (Python, JavaScript) and [ClaudeHunt](https://github.com/ClaudeHunt/claudehunt.github.io) (Astro, JavaScript). CapitolPulse is open to read, not to reuse. Nothing here is investment advice, and ClaudeHunt is not affiliated with Anthropic.
 
 ## <img src="assets/icons/lock.svg" width="26" height="26" alt=""> &nbsp;Private projects
 
