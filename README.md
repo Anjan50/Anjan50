@@ -61,17 +61,18 @@ I also built two finance applications on public company filings. Both run today,
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/tech/openapi.svg"><img src="assets/tech/openapi.svg" height="88" alt="OpenAPI"></picture>
 </p>
 
-## <img src="assets/icons/globe.svg" width="26" height="26" alt=""> &nbsp;Live projects
+## <img src="assets/icons/globe.svg" width="26" height="26" alt=""> &nbsp;Recent projects
 
-These three are running now, with fresh data most days. Select a card to open the site.
+The first three are live sites with fresh data most days, and their cards open the site. The phone agent runs on your own computer, and its card opens the code.
 
 <p align="center">
 <a href="https://anjan50.github.io/capitolpulse/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/capitolpulse.svg"><img src="assets/live/capitolpulse.svg" width="416" alt="CapitolPulse. Reads US House stock trade filings and compares them with the market. From February 2023 to December 31, 2026, $10,000 in an S&amp;P 500 fund became $18,189, and copying every purchase became $14,483."></picture></a>
 <a href="https://anjan50.github.io/paper-bell/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/paper-bell.svg"><img src="assets/live/paper-bell.svg" width="416" alt="Paper Bell. An AI trades $100,000 of pretend money for 40 trading days on real S&amp;P 500 prices. It records its reason, exit price and confidence before each trade, and every result stays public."></picture></a>
 <a href="https://claudehunt.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/claudehunt.svg"><img src="assets/live/claudehunt.svg" width="416" alt="ClaudeHunt. A daily guide to what people make with Claude: new finds, skills with security scans, lessons in pictures and prompts to copy. An unofficial community project."></picture></a>
+<a href="https://github.com/Anjan50/ai-phone-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/live/phone-agent.svg"><img src="assets/live/phone-agent.svg" width="416" alt="AI phone agent. Answers calls for restaurants and motels in English or Spanish, takes bookings, and gives the owner a recording, transcript and summary. A working demo on sample data, not yet used with real customers."></picture></a>
 </p>
 
-Code: [CapitolPulse](https://github.com/Anjan50/capitolpulse) (Python, FastAPI, Next.js), [Paper Bell](https://github.com/Anjan50/paper-bell) (Python, JavaScript) and [ClaudeHunt](https://github.com/ClaudeHunt/claudehunt.github.io) (Astro, JavaScript). CapitolPulse is open to read, not to reuse. Nothing here is investment advice, and ClaudeHunt is not affiliated with Anthropic.
+Code: [CapitolPulse](https://github.com/Anjan50/capitolpulse) (Python, FastAPI, Next.js), [Paper Bell](https://github.com/Anjan50/paper-bell) (Python, JavaScript), [ClaudeHunt](https://github.com/ClaudeHunt/claudehunt.github.io) (Astro, JavaScript) and [AI phone agent](https://github.com/Anjan50/ai-phone-agent) (Python, FastAPI, Next.js). CapitolPulse is open to read, not to reuse. Nothing here is investment advice, and ClaudeHunt is not affiliated with Anthropic.
 
 ## <img src="assets/icons/lock.svg" width="26" height="26" alt=""> &nbsp;Private projects
 
